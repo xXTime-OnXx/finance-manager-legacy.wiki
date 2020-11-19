@@ -5,3 +5,9 @@
 * Github Wiki
 * Ionic Setup
 * Firebase Setup
+
+# 19.11.2020
+* CI/CD
+* MockUps
+* Dokumentation
+* Authentifikation
