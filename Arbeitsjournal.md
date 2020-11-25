@@ -51,9 +51,9 @@ Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuelle
 # 31.12.2020
 *
 
-**Kurze Reflexion(Ferien-Update)::**
+**Kurze Reflexion(Ferien-Update):**
 
 # 7.1.2021
 *
 
-**Kurze Reflexion**
+**Kurze Reflexion:**
