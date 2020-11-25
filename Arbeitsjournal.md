@@ -22,3 +22,8 @@ Das Repository im Github ist erstellt und das Ionic Setup, das Firebase Setup, w
 **Kurze Reflexion:**
 Dank des Kanban-Boards gelang es uns die Arbeiten gut zu verteilen. Wir begannen mit dem Digitalisieren der Mockup's, Strukturieren der Dokumentation und Aufbau der CI/CD Pipeline. Durch diese Arbeiten haben wir eine soliden Ausgangspunkt erschafft welcher für die kommenden Arbeiten essentiell ist. Zuletzt hatten wir noch Zeit einen ersten Teil der Authentifikation zu starten.
 Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuellen Version nicht allen Anforderungen der Leitfrage entspricht.
+
+# 26.11.2020
+*
+
+**Kurze Reflexion:**
