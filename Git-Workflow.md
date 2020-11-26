@@ -10,6 +10,7 @@ Um das Naming einheitlich zu halten haben wir folgende Konventionen definiert:
 ```
 feature/[FM-XX]_feature-does-this
 ```
+# Beispiel
+<img src="https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png" alt="Git Feature-Branching Workflow" width="300"/>
 
-![Git Feature-Branching Workflow](https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png =250x)
-<img src="https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png" alt="Git Feature-Branching Workflow" width="250"/>
+In diesem Bild sieht man in Weiss den Verlauf des "Master" Branches und in Violett den eines "Feature" Branches.
