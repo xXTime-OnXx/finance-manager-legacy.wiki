@@ -5,9 +5,10 @@ In unserem Projekt verwenden wir ein Feature-Branching Workflow. Wie es der Name
 
 # Konventionen
 Um das Naming einheitlich zu halten haben wir folgende Konventionen definiert:
+
 **Feature Branch**
 ```
 feature/[FM-XX]_feature-does-this
 ```
 
-![Git Feature-Branching Workflow](https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png)
+![Git Feature-Branching Workflow](https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png =250x)
