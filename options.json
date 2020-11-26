@@ -5,10 +5,13 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Home.md"
+    ],
     "order": [
-      "Home.md",
       "Kurzfassung.md",
+      "Tech.md",
+      "Git-Workflow.md",
       "Reflexion.md",
       "Arbeitsjournal.md"
     ]

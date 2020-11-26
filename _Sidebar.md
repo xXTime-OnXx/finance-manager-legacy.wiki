@@ -1,6 +1,6 @@
   * [Kurzfassung](./Kurzfassung)
-  * [Tech](./tech)
-  * [Git Workflow](./git_workflow)
+  * [Tech](./Tech)
+  * [Git Workflow](./Git-Workflow)
   * [Reflexion](./Reflexion)
   * [Arbeitsjournal](./Arbeitsjournal)
 
