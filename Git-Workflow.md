@@ -12,3 +12,4 @@ feature/[FM-XX]_feature-does-this
 ```
 
 ![Git Feature-Branching Workflow](https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png =250x)
+<img src="https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png" alt="Git Feature-Branching Workflow" width="250"/>
