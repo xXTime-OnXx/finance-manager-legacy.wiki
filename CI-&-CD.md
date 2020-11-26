@@ -41,5 +41,77 @@ Zuerst wird das Projekt von Github auf dem Branch welcher den Workflow angestoss
 
 #### Build
 ```yaml
+build:
+  needs: test
+  if: github.event_name == 'pull_request' || github.ref == 'refs/heads/master'
+  runs-on: ubuntu-latest
 
+  steps:
+    - name: checkout repository
+      uses: actions/checkout@v2
+
+    - name: install dependencies
+      run: npm install
+
+    - name: build project
+      run: npm run build
+
+    - name: archive artifact
+      uses: actions/upload-artifact@master
+      with:
+        name: www
+        path: www
+```
+
+#### Deploy Preview
+```yaml
+deploy_preview:
+  needs: build
+  if: github.event_name == 'pull_request'
+  runs-on: ubuntu-latest
+
+  steps:
+    - name: checkout repository
+      uses: actions/checkout@v2
+
+    - name: download artifact
+      uses: actions/download-artifact@master
+      with:
+        name: www
+        path: www
+
+    - name: print pr number
+      run: echo "${{ github.event.number }}"
+
+    - name: deploy to firebase
+      uses: w9jds/firebase-action@master
+      with:
+        args: hosting:channel:deploy ${{ github.event.number }}
+      env:
+        FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+```
+
+#### Deploy
+```yaml
+deploy:
+  needs: build
+  if: github.ref == 'refs/heads/master'
+  runs-on: ubuntu-latest
+
+  steps:
+    - name: checkout repository
+      uses: actions/checkout@v2
+
+    - name: download artifact
+      uses: actions/download-artifact@master
+      with:
+        name: www
+        path: www
+
+    - name: deploy to firebase
+      uses: w9jds/firebase-action@master
+      with:
+        args: deploy --only hosting
+      env:
+        FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
 ```
