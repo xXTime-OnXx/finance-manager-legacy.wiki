@@ -24,12 +24,15 @@ Dank des Kanban-Boards gelang es uns die Arbeiten gut zu verteilen. Wir begannen
 Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuellen Version nicht allen Anforderungen der Leitfrage entspricht.
 
 # 26.11.2020
-*
+* Login & Register Page
+* Authentifikation über Firebase
+* AuthGuard 
+* Cloud Firestore
 
 **Kurze Reflexion:**
 
 # 3.12.2020
-*
+* (Login & Register Form Validierung)
 
 **Kurze Reflexion:**
 
