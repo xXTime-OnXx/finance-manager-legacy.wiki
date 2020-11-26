@@ -1,4 +1,4 @@
-  * [Home](./Home)
+  * [Einleitung](./Home)
   * [Kurzfassung](./Kurzfassung)
   * [Reflexion](./Reflexion)
   * [Arbeitsjournal](./Arbeitsjournal)
