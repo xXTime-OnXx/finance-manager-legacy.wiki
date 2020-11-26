@@ -8,8 +8,10 @@ Um das Naming einheitlich zu halten haben wir folgende Konventionen definiert:
 
 **Feature Branch**
 ```
-feature/[FM-XX]_feature-does-this
+feature/[FM-XX]_does-something
 ```
+_Hinweis: "[FM-XX]" ist ein Platzhalter für die Issue-Nummer welche jedes Issue im Projekt besitzt._
+
 # Beispiel
 <img src="https://user-images.githubusercontent.com/40767324/100336129-1498d800-2fd6-11eb-947d-d7fc7e1ea735.png" alt="Git Feature-Branching Workflow" width="300"/>
 
