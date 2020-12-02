@@ -28,8 +28,12 @@ Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuelle
 * Authentifikation über Firebase
 * AuthGuard 
 * Cloud Firestore
+* Reisen/Gruppen Feature
+* Git Workflow Dokumentation
+* CI/CD Dokumentation
 
 **Kurze Reflexion:**
+Da sich unser Projekt nun auf einem guten Stand befand konnten wir mit der Umsetzung der Authentifikation und Reisen/Gruppen beginnen. Um die beiden Features zu implementieren mussten wir zuerst unser Wissen über Firebase etwas auffrischen. Das abrufen der Cloud Firestore DB bereitete uns zu beginn etwas Schwierigkeiten zu. Unser Fokus lag bis anhin vorallem beim Programmieren. Deshalb beschäftigten wir uns diesesmal intensiver mit der Dokumentation.
 
 # 3.12.2020
 * (Login & Register Form Validierung)
