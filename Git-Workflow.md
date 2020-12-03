@@ -1,5 +1,5 @@
 ## Beschreibung
-Für die Versionsverwaltung und Sicherung des Quellcodes verwenden wir git. Ein Git Workflow definiert das Vorgehen und die Struktur welche beim verwenden von Git eingehalten werden sollte. 
+Für die Versionsverwaltung und Sicherung des Quellcodes verwenden wir Git. Ein Git Workflow definiert das Vorgehen und die Struktur welche beim verwenden von Git eingehalten werden sollte. 
 
 In unserem Projekt verwenden wir ein Feature-Branching Workflow. Wie es der Name bereits sagt gibt es pro Feature einen eigenen Branch. Dies ermöglicht eine einfache Zusammenarbeit in kleineren Teams und verhindert Zusammenführungskonflikte zwischen den Arbeitenden.
 
