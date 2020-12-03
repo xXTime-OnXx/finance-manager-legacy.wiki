@@ -40,6 +40,7 @@ test:
 Zuerst wird das Projekt von Github auf dem Branch welcher den Workflow angestossen hat "ausgecheckt". Danach werden die "dependencies" also Abhängigkeiten des Projektes installiert. Nach diesen beiden Schritten wird das "test" Skript, welches von Angular mitgeliefert wird, ausgeführt.
 
 #### Build
+
 ```yaml
 build:
   needs: test
