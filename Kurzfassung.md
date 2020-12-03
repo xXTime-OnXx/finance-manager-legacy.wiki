@@ -6,6 +6,7 @@ Dieses Problem möchten wir mit unserer Mobilen Applikation lösen.
 Durch die von uns erstelle App können für erstelle Reisen Quittungen gescannt, deklariert und angepasst werden. Diese Quittungen werden dann in der App zusammengetragen und verwaltet, sodass am Ende des Aufenthalts eine Endabrechnung erstellt werden kann.
 
 # Umsetzung 
-
+Für die Umsetzung haben wir uns GitHub und seine Features zu nutze gemacht. So konnten wir für alle benötigten Features unserer App, User-Storys erstellen. Mit dem erstellen von Tasks und Priorisierungen konnten wir eine klare Struktur in den Ablauf unseres Projekts bringen. Ausserdem konnten wir Abhängigkeiten und Schwierigkeiten besser erkennen.
+Die einzelnen Userstories sowie die Probleme und Schwierigkeiten die wir dabei hatten wurden in diesem Dokument festgehalten. Weiter haben wir auch alle weiteren Tools und Techniken welche wir verwendeten dokumentiert. 
 
 # Ergebnis
