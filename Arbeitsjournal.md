@@ -36,12 +36,12 @@ Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuelle
 Da sich unser Projekt nun auf einem guten Stand befand konnten wir mit der Umsetzung der Authentifikation und Reisen/Gruppen beginnen. Um die beiden Features zu implementieren mussten wir zuerst unser Wissen über Firebase etwas auffrischen. Das abrufen der Cloud Firestore DB bereitete uns zu beginn etwas Schwierigkeiten zu. Unser Fokus lag bis anhin vorallem beim Programmieren. Deshalb beschäftigten wir uns diesesmal intensiver mit der Dokumentation.
 
 # 3.12.2020
-* (Login & Register Form Validierung)
+* Login & Register Form Validierung
 
 **Kurze Reflexion:**
 
 # 10.12.2020
-*
+* (Validierung dokumentieren)
 
 **Kurze Reflexion:**
 
