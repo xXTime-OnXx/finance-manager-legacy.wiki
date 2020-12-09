@@ -37,6 +37,8 @@ Da sich unser Projekt nun auf einem guten Stand befand konnten wir mit der Umset
 
 # 3.12.2020
 * Login & Register Form Validierung
+* Implementierung Reisen/Gruppen
+* Service Testing
 
 **Kurze Reflexion:**
 
