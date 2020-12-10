@@ -33,14 +33,16 @@ Beim umsetzen der Pipeline gab es kleine Verzögerungen, da sie mit der aktuelle
 * CI/CD Dokumentation
 
 **Kurze Reflexion:**
-Da sich unser Projekt nun auf einem guten Stand befand konnten wir mit der Umsetzung der Authentifikation und Reisen/Gruppen beginnen. Um die beiden Features zu implementieren mussten wir zuerst unser Wissen über Firebase etwas auffrischen. Das abrufen der Cloud Firestore DB bereitete uns zu beginn etwas Schwierigkeiten zu. Unser Fokus lag bis anhin vorallem beim Programmieren. Deshalb beschäftigten wir uns diesesmal intensiver mit der Dokumentation.
+Da sich unser Projekt nun auf einem guten Stand befand konnten wir mit der Umsetzung der Authentifikation und Reisen/Gruppen beginnen. Um die beiden Features zu implementieren mussten wir zuerst unser Wissen über Firebase etwas auffrischen. Das abrufen der Cloud Firestore DB bereitete uns zu beginn etwas Schwierigkeiten zu. Unser Fokus lag bis anhin vor allem beim Programmieren. Deshalb beschäftigten wir uns dieses mal intensiver mit der Dokumentation.
 
 # 3.12.2020
 * Login & Register Form Validierung
 * Implementierung Reisen/Gruppen
 * Service Testing
+* Dokumentierung Kurzfassung und Ausgangslage
 
 **Kurze Reflexion:**
+Da Unsere Setupprozesse nun abgeschlossen waren konnten wir voll mit dem Programmieren beginnen. So schlossen wir die Implementierung des Login/Registrierung sowie die Page der Reisen/Gruppen bereits ab. Unser Login verfahren haben wir so Implementiert das es dieses einfach und schnell für die kommenden Seiten zu implementieren ist. Ob dies wirklich so ist werden wir nächste Woche sehen und dokumentieren. Weiter konnten wir grossen Teil der Pflichtkapitel vervollständigen, korrigieren und abschliessen. 
 
 # 10.12.2020
 * (Validierung dokumentieren)
