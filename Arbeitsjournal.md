@@ -48,8 +48,11 @@ Da Unsere Setupprozesse nun abgeschlossen waren konnten wir voll mit dem Program
 * (Validierung dokumentieren)
 * (Auth Service & Guard Tests)
 * (Authentication UserStory erfassen)
+* Reisen/Gruppen Detailseite
+* Features Mergen
 
 **Kurze Reflexion:**
+
 
 # 17.12.2020
 *
