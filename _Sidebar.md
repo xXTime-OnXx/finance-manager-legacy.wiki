@@ -1,7 +1,7 @@
 <img src="https://user-images.githubusercontent.com/40767324/100352841-df987f80-2fed-11eb-8dee-81283557b118.png" alt="Finance Manager Logo" width="150px"/>
 
   * [Kurzfassung](./Kurzfassung)
-  * [Umsetzung] (./Umsetzung)
+  * [Umsetzung](./Umsetzung)
   * [Userstorys](./Userstorys)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
