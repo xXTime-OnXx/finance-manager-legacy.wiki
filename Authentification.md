@@ -11,7 +11,7 @@ Der Benutzer soll sich mit seiner registrierten Email und dem dazugehörigen Pas
 Sobald er seine Login-Daten eingegeben hat und auf 'Anmelden' geklickt hat, kommt er auf die Startseite mit seinen, wenn schon vorhanden, Reisen.
 
 ### Registrieren
-Der Besucher soll sich mit seiner Email und einem Passwort, welches wiederholt eingegeben werden muss, beim Finance Manager registrieren können.
+Der Besucher soll sich mit seiner Email, einem Benutzernamen und einem Passwort, welches wiederholt eingegeben werden muss, beim Finance Manager registrieren können.
 Sobald er mit dem Bestätigen des 'Registrieren' Button und korrekten Eingaben einen Benutzer erstellt hat, kommt er auf die Startseite 'Reisen'.
 
 ### Abmelden
