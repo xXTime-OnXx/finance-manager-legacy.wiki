@@ -5,6 +5,6 @@ Für alle unsere Features haben wir Userstory erstellt. Probleme und Schwierigke
 **Summary:**
 Als Benutzer, möchte ich im Tab Reisen all meine Reisen sehen um einen besseren Überblick über meine Aktivitäten zu erhalten.
 
-**Umsetzung**
+**Umsetzung:**
 asdf adfadsfjkdfla
 
