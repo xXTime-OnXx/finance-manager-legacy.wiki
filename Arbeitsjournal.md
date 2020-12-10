@@ -46,6 +46,8 @@ Da Unsere Setupprozesse nun abgeschlossen waren konnten wir voll mit dem Program
 
 # 10.12.2020
 * (Validierung dokumentieren)
+* (Auth Service & Guard Tests)
+* (Authentication UserStory erfassen)
 
 **Kurze Reflexion:**
 
