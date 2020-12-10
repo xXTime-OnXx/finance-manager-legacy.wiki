@@ -3,30 +3,33 @@ Als Benutzer des Finance Manager möchte ich mich Authentifizieren können um al
 (Registrieren, Anmelden und wieder Abmelden)
 
 ## Anforderungen
-# Firebase Implementation
+### Firebase Implementation
 Die Authentifizierung soll über den von Firebase bereitgestellten Authentifizierungs-Funktion erfolgen.
 
-# Anmelden
+### Anmelden
 Der Benutzer soll sich mit seiner registrierten Email und dem dazugehörigen Passwort anmelden können.
 Sobald er seine Login-Daten eingegeben hat und auf 'Anmelden' geklickt hat, kommt er auf die Startseite mit seinen, wenn schon vorhanden, Reisen.
 
-# Registrieren
+### Registrieren
 Der Besucher soll sich mit seiner Email und einem Passwort, welches wiederholt eingegeben werden muss, beim Finance Manager registrieren können.
 Sobald er mit dem Bestätigen des 'Registrieren' Button und korrekten Eingaben einen Benutzer erstellt hat, kommt er auf die Startseite 'Reisen'.
 
-# Routing & Guard
+### Abmelden
+Der Benutzer soll sich wieder abmelden können und auf die Login-/Anmelde-Seite gelangen.
+
+### Routing & Guard
 Als Startseite des Finance Manager wird die Login-/Anmelde-Seite aufgerufen, bei der sich der Besucher, sofern er bereits einen Benutzer erstellt hat, anmelden kann und somit auf die 'Reisen'-Seite gelangt.
 Wenn der Besucher noch keinen Benutzer erstellt hat, kann er mit dem Link 'Jetzt registrieren' auf die Registrieren-Seite gelangen, wo er sich dann mit Email und Password einen Benutzer erstellen kann.
 
-# Validation
+### Validation
 Beim Login/Anmelden und beim Registrieren wird eine valide Email verlangt, die aus mindestens 6 Zeichen besteht und das Pattern einer Email einhaltet.
 Das Passwort muss mindestens 8 Zeichen beinhalten und bei der Registrierung zur Sicherheit wiederholt werden.
 
-# Dokumentieren
+### Dokumentieren
 Wie die Authentifizierung aufgebaut ist soll dokumentiert werden.
 
 ## Ergebnis
-# Validierung
+### Validierung
 
 ## Reflexion
 Beim Bearbeiten der User Story hat es beim Erstellen der Service Tests Probleme gegeben, die mit Absprache im Team schnell gelöst werden konnte.
