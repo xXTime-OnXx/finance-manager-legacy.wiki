@@ -50,8 +50,10 @@ Da Unsere Setupprozesse nun abgeschlossen waren konnten wir voll mit dem Program
 * (Authentication UserStory erfassen)
 * Reisen/Gruppen Detailseite
 * Features Mergen
+* Dokumentation
 
 **Kurze Reflexion:**
+Die Vorarbeiten welche wir die letzten Wochen leisteten haben sich ausgezahlt. So war die Anpassung und Verwendung des Logins durch verhältnissmässig wenig aufwand realisierbar. Weiter konnten wie die erste View der Reisen/Gruppen abschliessen. Mit der Detailansicht der einzelnen Reisen haben wir nun begonnen und werden wir weiter ausbauen. Auch die Dokumentation wurde weitergeführt. So dokumentieren wir nun auf einer neuen Seite jede Userstory kurz mit einem "Summary" und einem Abschnitt "Umsetzung"
 Um die Effizienz zu steigern, haben wir uns dafür entschieden, die aktuellen Features auf den Master zu bringen, damit wir die Möglichkeit haben an weiteren Features zu arbeiten. Dabei hatten wir vor allem beim Zusammenfügen der beiden Features mühe.
 
 # 17.12.2020
