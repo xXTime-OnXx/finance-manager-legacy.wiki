@@ -1,7 +1,7 @@
-# UserStory: Authentification
+## UserStory: Authentification
+Als Benutzer des Finance Manager möchte ich mich Authentifizieren können um als Benutzer den Finance Manager nutzen zu können.
 
 ## Anforderungen
-
 
 ## Ergebnis
 # Validierung
