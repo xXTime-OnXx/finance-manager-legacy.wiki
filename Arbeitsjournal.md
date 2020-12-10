@@ -52,7 +52,7 @@ Da Unsere Setupprozesse nun abgeschlossen waren konnten wir voll mit dem Program
 * Features Mergen
 
 **Kurze Reflexion:**
-
+Um die Effizienz zu steigern, haben wir uns dafür entschieden, die aktuellen Features auf den Master zu bringen, damit wir die Möglichkeit haben an weiteren Features zu arbeiten. Dabei hatten wir vor allem beim Zusammenfügen der beiden Features mühe.
 
 # 17.12.2020
 *
