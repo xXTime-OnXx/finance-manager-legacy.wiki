@@ -2,6 +2,8 @@
 Firebase bietet eine Authentifizierung von Benutzern mit Backend-Dienste, benutzerfreundlicher SDKs und vorgefertigten UI-Bibliotheken an.
 Die Authentifizierung wird über Email und Passwörtern, Telefonnummern und beliebten Verbundidentitätsanbietern wie Google, Facebook und Twitter erfolgt.
 
+![1_2Z8ZwUHL9QSTUEF7u5dVmg](https://user-images.githubusercontent.com/34132938/102495835-eb201900-4076-11eb-93ba-8c6875657732.png)
+
 Zuerst erhaltet man die Besucherdaten und dann werden die Anmeldeinformationen anschliessend an das Firebase-Authentifizierungs-SDK gesendet. Deren Firebase Backend-Services überprüfen dann diese Anmeldeinformationen und senden eine Antwort an den Client zurück.
 Bei erfolgreicher Anmeldung kann man dann die grundlegenden Informationen über den Benutzer, die in anderen Firebase-Produkten gespeichert sind, steuern.
 
