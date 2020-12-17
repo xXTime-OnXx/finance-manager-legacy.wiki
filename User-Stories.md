@@ -7,4 +7,4 @@ Als Benutzer, möchte ich im Tab Reisen all meine Reisen sehen um einen besseren
 ## Umsetzung
 asdf adfadsfjkdfla
 
-##Issue:** [[FM-02] Gruppe / Reise](https://github.com/xXTime-OnXx/finance-manager/issues/4)
+**Issue:** [[FM-02] Gruppe / Reise](https://github.com/xXTime-OnXx/finance-manager/issues/4)
