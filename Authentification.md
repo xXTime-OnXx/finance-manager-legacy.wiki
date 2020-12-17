@@ -26,10 +26,7 @@ Beim Login/Anmelden und beim Registrieren wird eine valide Email verlangt, die a
 Das Passwort muss mindestens 8 Zeichen beinhalten und bei der Registrierung zur Sicherheit wiederholt werden.
 
 ### Dokumentieren
-Wie die Authentifizierung aufgebaut ist soll dokumentiert werden.
-
-## Ergebnis
-### Validierung
+Wie die Authentifizierung über Firebase aufgebaut ist soll dokumentiert werden.
 
 ## Reflexion
 Beim Bearbeiten der User Story hat es beim Erstellen der Service Tests Probleme gegeben, die mit Absprache im Team schnell gelöst werden konnte.
