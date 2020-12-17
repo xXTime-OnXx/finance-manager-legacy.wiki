@@ -8,6 +8,8 @@ Bei erfolgreicher Anmeldung kann man dann die grundlegenden Informationen über 
 ## Anwendung im Finance-Manager
 Im Finance-Manager wird die Email- und passwortbasierte Authentifizierung genutzt. Somit kann sich der Besucher des Finance-Managers mit seiner Email und einem erstellten Passwort registrieren. Danach kann sich der Besucher mit dem erstellten Benutzer wieder über die Email mit dem dazugehörigen Passwort anmelden und den Finance-Manager anwenden.
 
+## Nutzung von Firebase-AuthGuard
+
 Dazu wird im Finance-Manager die Benutzerdaten anschliessend in die Cloud Firestore gespeichert.
 
 # Cloud Firestore
