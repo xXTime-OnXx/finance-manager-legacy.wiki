@@ -10,6 +10,26 @@ Im Finance-Manager wird die Email- und passwortbasierte Authentifizierung genutz
 
 ## Nutzung von Firebase-AuthGuard
 
+Der Benutzer muss sich über das Login autorisieren, um auf die Hauptseite vom Finance-Manager zu gelangen.
+```yaml
+   path: 'login',
+   loadChildren: () => import('./page/auth/login/login.module').then(m => m.LoginPageModule),
+   canActivate: [AngularFireAuthGuard],
+   data: { authGuardPipe: redirectLoggedInToRoot }
+```
+* Die Bedingungen ist, dass "canActivate" über den angewendeten AngularFireAuthGuard "true" sein.
+* Wenn die Bedingung erfüllt ist, wird der Benutzer auf den Root geleitet.
+
+Der Benutzer muss eingeloggt sein, um auf eigentliche Seiten vom Finance-Manager zu gelangen.
+```yaml
+   path: '',
+   loadChildren: () => import('./page/tabs/tabs.module').then(m => m.TabsPageModule),
+   canActivate: [AngularFireAuthGuard],
+   data: { authGuardPipe: redirectUnauthorizedToLogin }
+```
+* Die Bedingungen ist, dass "canActivate" über den angewendeten AngularFireAuthGuard "true" sein, was nur zutreffen kann, wenn der Benutzer eingeloggt ist.
+* Wenn die Bedingung erfüllt ist, wird der Benutzer auf den Root geleitet und ansonsten auf die Login-Seite umgeleitet.
+
 Dazu wird im Finance-Manager die Benutzerdaten anschliessend in die Cloud Firestore gespeichert.
 
 # Cloud Firestore
