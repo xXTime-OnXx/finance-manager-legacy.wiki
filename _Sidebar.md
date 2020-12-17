@@ -2,7 +2,7 @@
 
   * [Kurzfassung](./Kurzfassung)
   * [Umsetzung](./Umsetzung)
-  * [Userstorys](./Userstorys)
+  * [User Stories](./Userstorys)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
