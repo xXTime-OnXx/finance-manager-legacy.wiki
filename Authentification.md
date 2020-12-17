@@ -1,6 +1,5 @@
-## UserStory: Authentification
-Als Benutzer des Finance Manager möchte ich mich Authentifizieren können um als Benutzer den Finance Manager nutzen zu können.
-(Registrieren, Anmelden und wieder Abmelden)
+# Authentification
+Als Benutzer des Finance Manager möchte ich mich Authentifizieren um als Benutzer den Finance Manager nutzen zu können.
 
 ## Anforderungen
 ### Firebase Implementation
@@ -34,3 +33,6 @@ Die übrigen Aufgaben konnten reibungslos erledigt werden.
 
 ## Hilfestellung / Quellen
 ÜK Ionic-Modul 335: https://m335.ict-bz.ch/tag-4/route-guards
+
+**Issue:** [[FM-01] Authentification](https://github.com/xXTime-OnXx/finance-manager/issues/1)
+
