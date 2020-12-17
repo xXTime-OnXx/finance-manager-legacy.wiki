@@ -66,6 +66,7 @@ build:
 Damit der Job startet muss zuerst der "test" Job erfolgreich durchgelaufen sein. Ausserdem wird dieser Job nur ausgeführt, falls der Workflow durch einen Pull-Request oder einen Push auf den "master" Branch angestossen wurde. Danach wird das Projekt wie vorher zuerst von Github herunter geladen und die Abhängigkeiten werden installiert. Nachdem diese beiden Schritte gemacht wurden, kann das "build" Skript ausgeführt werden. Zuletzt wird die Kompilierte Version mit einer Action von Github archiviert, um die zuletzt gemachten Schritte in den folgenden Jobs nicht nochmals ausführen zu müssen.
 
 #### Deploy Preview
+Der "deploy_preview" Job erstellt ein Deployment für den Pull-Request. Somit kann ein neues Feature getestet werden, bevor es auf den "master" Branch zusammengeführt wird.
 ```yaml
 deploy_preview:
   needs: build
