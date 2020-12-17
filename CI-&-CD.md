@@ -116,3 +116,6 @@ deploy:
       env:
         FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
 ```
+
+## Referenz
+[Finance Manager CI / CD Workflow](https://github.com/xXTime-OnXx/finance-manager/blob/master/.github/workflows/continuous-integration-delivery.yml)
