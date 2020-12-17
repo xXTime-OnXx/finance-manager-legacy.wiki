@@ -93,6 +93,7 @@ deploy_preview:
       env:
         FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
 ```
+Der Job hat eine Abhängigkeit auf den "build" Job und startet somit erst, wenn dieser erfolgreich ist. Ebenso wird geprüft ob der Workflow von einem Pull-Request angestossen wurde. Andernfalls wird dieser Schritt ausgelassen. Falls diese Konditionen zutreffen, wird zuerst das Repository heruntergeladen. Darauf folgt das Herunterladen der Kompilation welche zuvor über eine Github Action archiviert wurde. Um das Preview Deployment zu identifizieren, geben wir die Pull-Request Nummer als name an, welche danach in der Url für das preview Deployment stehen wird. Für das Deployment nach Firebase wird wieder eine Action von Github verwendet.
 
 #### Deploy
 ```yaml
