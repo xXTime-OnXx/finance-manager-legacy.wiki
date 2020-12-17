@@ -40,7 +40,7 @@ test:
 Zuerst wird das Projekt von Github auf dem Branch welcher den Workflow angestossen hat "ausgecheckt". Danach werden die "dependencies" also Abhängigkeiten des Projektes installiert. Nach diesen beiden Schritten wird das "test" Skript, welches von Angular mitgeliefert wird, ausgeführt.
 
 #### Build
-
+Der "build" Job ist für das Kompilieren der Applikation zuständig. Es erstellt eine kompilierte Version des Projektes, welche im nächsten Schritt für das Deployment gebraucht wird.
 ```yaml
 build:
   needs: test
@@ -63,6 +63,7 @@ build:
         name: www
         path: www
 ```
+Damit der Job startet muss zuerst der "test" Job erfolgreich durchgelaufen sein. Ausserdem wird dieser Job nur ausgeführt, falls der Workflow durch einen Pull-Request oder einen Push auf den "master" Branch angestossen wurde. Danach wird das Projekt wie vorher zuerst von Github herunter geladen und die Abhängigkeiten werden installiert. Nachdem diese beiden Schritte gemacht wurden, kann das "build" Skript ausgeführt werden. Zuletzt wird die Kompilierte Version mit einer Action von Github archiviert, um die zuletzt gemachten Schritte in den folgenden Jobs nicht nochmals ausführen zu müssen.
 
 #### Deploy Preview
 ```yaml
