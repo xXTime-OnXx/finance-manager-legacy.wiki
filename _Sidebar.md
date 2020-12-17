@@ -6,6 +6,7 @@
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
+    * [Firebase](./Firebase)
   * [Reflexion](./Reflexion)
   * [Arbeitsjournal](./Arbeitsjournal)
   * [Quellenverzeichnis](./Quellenverzeichnis)
