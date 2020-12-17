@@ -27,15 +27,10 @@ Für das Login wird dann die bereitgestellte "signInWithEmailAndPassword" von de
 
 Das Logout Verfahren wird über die bereitgestellte "signOut" von dem AngularFireAuth gebraucht.
 ```yaml
-  await this.afAuth.signInWithEmailAndPassword(email, password);
+  await this.afAuth.signOut();
 ```
-* Die Email und das Passwort werden über das Login-Formular mitgegeben.
 
 ## Nutzung von Firebase-AuthGuard
-Der Benutzer muss sich über das Login autorisieren, um auf die Hauptseite vom Finance-Manager zu gelangen.
-```yaml
-   await this.afAuth.signOut();
-```
 
 Der Benutzer muss eingeloggt sein, um auf eigentliche Seiten vom Finance-Manager zu gelangen.
 ```yaml
