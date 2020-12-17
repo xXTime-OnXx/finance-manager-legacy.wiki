@@ -8,8 +8,24 @@ Bei erfolgreicher Anmeldung kann man dann die grundlegenden Informationen über 
 ## Anwendung im Finance-Manager
 Im Finance-Manager wird die Email- und passwortbasierte Authentifizierung genutzt. Somit kann sich der Besucher des Finance-Managers mit seiner Email und einem erstellten Passwort registrieren. Danach kann sich der Besucher mit dem erstellten Benutzer wieder über die Email mit dem dazugehörigen Passwort anmelden und den Finance-Manager anwenden.
 
-## Nutzung von Firebase-AuthGuard
+Die Registration wird über die bereitgestellte "createUserWithEmailAndPassword" gemacht:
+```yaml
+  async register(email: string, password: string) {
+    await this.afAuth.createUserWithEmailAndPassword(email, password).then(() => {
+      console.log('You have successfully registered a user!');
+    });
+    await this.route.navigate(['tabs']);
+  }
+```
+* Die Email und das Passwort werden über das Registration-Formular mitgegeben.
 
+... Für das Login wird dann die bereitgestellte "signInWithEmailAndPassword"
+```yaml
+  await this.afAuth.signInWithEmailAndPassword(email, password);
+```
+* Die Email und das Passwort werden über das Login-Formular mitgegeben.
+
+## Nutzung von Firebase-AuthGuard
 Der Benutzer muss sich über das Login autorisieren, um auf die Hauptseite vom Finance-Manager zu gelangen.
 ```yaml
    path: 'login',
