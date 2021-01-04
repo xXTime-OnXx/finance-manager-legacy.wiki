@@ -7,7 +7,7 @@
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
     * [Firebase](./Firebase)
-    * [Testing](./Testing)
+    * [Testkonzept](./Testkonzept)
   * [Reflexion](./Reflexion)
   * [Arbeitsjournal](./Arbeitsjournal)
   * [Quellenverzeichnis](./Quellenverzeichnis)
