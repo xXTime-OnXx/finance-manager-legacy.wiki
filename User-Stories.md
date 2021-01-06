@@ -36,7 +36,7 @@ Die übrigen Aufgaben konnten reibungslos erledigt werden.
 ## Hilfestellung / Quellen
 ÜK Ionic-Modul 335: https://m335.ict-bz.ch/tag-4/route-guards
 
-**Issue:** [[FM-01] Authentification](https://github.com/xXTime-OnXx/finance-manager/issues/1)]
+**Issue:** [[FM-01] Authentification](https://github.com/xXTime-OnXx/finance-manager/issues/1)
 
 # Gruppe / Reisen
 ## Summary
@@ -64,7 +64,7 @@ Bei der Umsetzung dieser Story, gab es gewisse Anfangsschwierigkeiten, da wir un
 
 ## Hilfestellung / Quellen
 
-**Issue:** [[FM-02] Gruppe / Reise](https://github.com/xXTime-OnXx/finance-manager/issues/4)]
+**Issue:** [[FM-02] Gruppe / Reise](https://github.com/xXTime-OnXx/finance-manager/issues/4)
 
 # Manuelle Betragserfassung
 ## Summary
@@ -94,6 +94,6 @@ Diese Story war mit relativ viel Zeitaufwand verbunden da wir uns bereits vor de
 https://stackoverflow.com/questions/54874586/using-a-variable-as-a-firebase-reference-in-angular
 https://ionicframework.com/docs/api/fab
 
-**Issue:** [[FM-05] Manuelle Betragserfassung(https://github.com/xXTime-OnXx/finance-manager/issues/4)]
+**Issue:** [[FM-05] Manuelle Betragserfassung(https://github.com/xXTime-OnXx/finance-manager/issues/4)
 
 
