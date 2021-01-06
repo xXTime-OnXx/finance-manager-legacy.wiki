@@ -7,10 +7,6 @@ Für die erste Ideen und Ansätze genügten uns Handskizzen.
 Diese Handskizzen digitalisierten wir anschliessend noch um eine detailliertere Ansicht zu bekommen.
 ![Moqups](https://user-images.githubusercontent.com/44633422/101775388-b1d43000-3aef-11eb-90e1-4d36f73caee3.png)
 
-### Entwicklungsumgebung
-Uns war klar wenn wir sauberen Code schreiben wollten war es die Konfiguration unserer Entwicklungsumgebungen sehr wichtig. Jedoch hatten wir nicht die gleichen Firmen Standards (bbv -> Visual Studio Code, CSS -> IntelliJ). Da wir aber auf unseren Geschäftsgeräten entwickeln wollten und auch in den jeweiligen Umgebungen Erfahrungen und Arbeitstechniken gesammelt haben, entschieden wir uns die gewohnten Umgebungen beizubehalten. So mussten wir Coding die "coding guidlines" im vorhinein zusammen besprechen und definieren. 
-In den meisten Projekten in denen wir waren, wurden die IDE Konfigurationen durch das .gitignore file vom Repo ferngehalten. Jedoch war die Dokumentation unserer IDE Konfiguration ein Bewertungskriterium aus diesem grund haben wier die vollständige IntelliJ Konfiguration am ende unseres Projekts in unser Repo hochgeladen.
-
 ### Software Entwicklungsmodel
 Da wir uns aus jensten Projekten in der Schule aber auch im Betrieb gewohnt waren mit Entwicklungsmodellen zu arbeiten war es nur logisch auch bei diesem Projekt eines einzusetzen. In den Betrieben arbeiten alle Mitglieder mit Scrum. Für unser Projekt jedoch beschlossen wir Kanban zu verwenden. Dafür Sprach das Github bereits ein Projec-Board zur Verfügung stellt, wie es bei Kanban vorgesehen ist. Weiter stellten wir fest das fixe Sprints, wie dies bei Scrum vorgesehen ist, nicht sinnvoll sein würden da wir in der Woche nur ca. 4 Lektionen arbeiten werden.
 Wir definierten vor dem beginn der Programmierung Userstorys. Durch diese konnten wir Abhängigkeiten erkenne, beurteilen und vermeiden. Für die einzelnen Userstorys erstellten wir Tasks, diese wiesen Abhängigkeiten untereinander ab. Daher sortierten wir hier bewusst ihre Reihenfolge.
@@ -20,3 +16,7 @@ Wir definierten vor dem beginn der Programmierung Userstorys. Durch diese konnte
 Unser [Kanban-Board](https://github.com/xXTime-OnXx/finance-manager/projects/1) konfigurierten wird so das wir 4 Spalten hatte. "ToDo" für zukünftige UserStortys, "In Progress" für Storys die gerade implementiert werden, Review/Test für Storys welche von den weiteren Teammitglieder gereviewed werden oder in der Testing Phase sind und Done für die Vollendeden.
 
 ![KanBan](https://user-images.githubusercontent.com/44633422/103827773-054b8680-507a-11eb-9fd0-e5f0b56a23b9.JPG)
+
+### Entwicklungsumgebung
+Uns war klar wenn wir sauberen Code schreiben wollten war es die Konfiguration unserer Entwicklungsumgebungen sehr wichtig. Jedoch hatten wir nicht die gleichen Firmen Standards (bbv -> Visual Studio Code, CSS -> IntelliJ). Da wir aber auf unseren Geschäftsgeräten entwickeln wollten und auch in den jeweiligen Umgebungen Erfahrungen und Arbeitstechniken gesammelt haben, entschieden wir uns die gewohnten Umgebungen beizubehalten. So mussten wir Coding die "coding guidlines" im vorhinein zusammen besprechen und definieren. 
+In den meisten Projekten in denen wir waren, wurden die IDE Konfigurationen durch das .gitignore file vom Repo ferngehalten. Jedoch war die Dokumentation unserer IDE Konfiguration ein Bewertungskriterium aus diesem grund haben wier die vollständige IntelliJ Konfiguration am ende unseres Projekts in unser Repo hochgeladen.
