@@ -7,7 +7,7 @@ Wir waren uns jedoch einig auf e2e Tests zu verzichten, da wir nicht sehr viel E
 
 Eine ebenso wichtige Testmethode war das Pull-Request Review. Durch die CI/CD Pipeline hatten wir die Möglichkeit bei jedem Pull-Request ein Code- und UI-Review durchzuführen bevor der Pull-Request Merge ausgeführt wird.
 
-Da eines unser Team-Mitglieder im laufe seiner Lehre ein Testing-Zertifikat erlangen konnte, nutzen wir bewusst dies Wissen und Erfarungen. Mit explorativ testen, für welches wir bewusste Zeit Fenster setzten, konnten wir einige Fehler entdecken. Um diese dann reproduzieren zu konnten verwendeten wir die Applikation "Steps Recorder". In diesem ist sehr gut ersichtlich was, zu welchem Zeitpunkt, geklickt wurde. 
+Da eines unser Team-Mitglieder im laufe seiner Lehre ein Testing-Zertifikat erlangen konnte, nutzen wir bewusst dies Wissen und Erfarungen. Mit explorativ testen, für welches wir bewusste Zeit Fenster setzten, konnten wir einige Fehler entdecken. Um diese dann reproduzieren zu konnten verwendeten wir die Applikation "Steps Recorder". In diesem ist sehr gut ersichtlich was, zu welchem Zeitpunkt, geklickt wurde.
 ![Capture](https://user-images.githubusercontent.com/44633422/103810135-002b0f00-505b-11eb-8600-72b1fa725d47.JPG)
 
 ## Testmittel
