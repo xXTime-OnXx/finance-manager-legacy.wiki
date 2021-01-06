@@ -6,3 +6,7 @@ Für die erste Ideen und Ansätze genügten uns Handskizzen.
 
 Diese Handskizzen digitalisierten wir anschliessend noch um eine detailliertere Ansicht zu bekommen.
 ![Moqups](https://user-images.githubusercontent.com/44633422/101775388-b1d43000-3aef-11eb-90e1-4d36f73caee3.png)
+
+###Entwicklungsumgebung
+Uns war klar wenn wir sauberen Code schreiben wollten war es die Konfiguration unserer Entwicklungsumgebungen sehr wichtig. Jedoch hatten wir nicht die gleichen Firmen Standards (bbv -> Visual Studio Code, CSS -> IntelliJ). Da wir aber auf unseren Geschäftsgeräten entwickeln wollten und auch in den jeweiligen Umgebungen Erfahrungen und Arbeitstechniken gesammelt haben, entschieden wir uns die gewohnten Umgebungen beizubehalten. So mussten wir Coding die "coding guidlines" im vorhinein zusammen besprechen und definieren. 
+In den meisten Projekten in denen wir waren, wurden die IDE Konfigurationen durch das .gitignore file vom Repo ferngehalten. Da dies für jedoch für kommende Weiterentwicklungen jedoch nützlich sein könnte beschlossen wir die IntelliJ Konfiguration zu commiten. Diese können in die IntelliJ Umgebung importiert werden. 
