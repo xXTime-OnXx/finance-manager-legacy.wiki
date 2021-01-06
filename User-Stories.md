@@ -94,6 +94,5 @@ Diese Story war mit relativ viel Zeitaufwand verbunden da wir uns bereits vor de
 https://stackoverflow.com/questions/54874586/using-a-variable-as-a-firebase-reference-in-angular
 https://ionicframework.com/docs/api/fab
 
-**Issue:** [[FM-05] Manuelle Betragserfassung(https://github.com/xXTime-OnXx/finance-manager/issues/4)
-
+**Issue:** [[FM-05] Manuelle Betragserfassung](https://github.com/xXTime-OnXx/finance-manager/issues/4)
 
