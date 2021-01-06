@@ -8,7 +8,7 @@
     * [CI & CD](./CI-&-CD)
     * [Firebase](./Firebase)
     * [Testkonzept](./Testkonzept)
-    *[Strukturierung](./Strukturierung)
+    * [Strukturierung](./Strukturierung)
   * [Reflexion](./Reflexion)
   * [Arbeitsjournal](./Arbeitsjournal)
   * [Quellenverzeichnis](./Quellenverzeichnis)
