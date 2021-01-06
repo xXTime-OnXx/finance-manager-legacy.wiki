@@ -1,0 +1,1 @@
+Da wir 3 Personen im Team waren, welche zeitgleich an verschiedenen Problemen arbeiteten, versuchten wir zu beginn unseres Projekt möglichst unabhängige Teilsysteme zu skizieren und definieren.
