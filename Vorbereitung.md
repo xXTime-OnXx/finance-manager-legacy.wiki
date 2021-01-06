@@ -17,5 +17,6 @@ Wir definierten vor dem beginn der Programmierung Userstorys. Durch diese konnte
 
 ![UserStory](https://user-images.githubusercontent.com/44633422/103827587-a2f28600-5079-11eb-87c3-eaedfbc19b43.JPG)
 
-
 Unser [Kanban-Board](https://github.com/xXTime-OnXx/finance-manager/projects/1) konfigurierten wird so das wir 4 Spalten hatte. "ToDo" für zukünftige UserStortys, "In Progress" für Storys die gerade implementiert werden, Review/Test für Storys welche von den weiteren Teammitglieder gereviewed werden oder in der Testing Phase sind und Done für die Vollendeden.
+
+![KanBan](https://user-images.githubusercontent.com/44633422/103827773-054b8680-507a-11eb-9fd0-e5f0b56a23b9.JPG)
