@@ -61,7 +61,7 @@ Der AngularFirestore Service bietet die Funktion `collection()` an, welche es er
 
 Beispiel:
 ```javascript
-await this.afs.collection('receipt').add(addReceiptDto);
+this.afs.collection('receipt');
 ```
 
 ## Document
@@ -69,5 +69,5 @@ Wie bei der Collection gibt es auch eine Möglichkeit um direkt auf die Referenz
 
 Beispiel:
 ```javascript
-await this.afs.collection('receipt').doc(receiptId);
+this.afs.collection('receipt').doc(receiptId);
 ```
