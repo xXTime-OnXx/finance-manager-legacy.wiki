@@ -57,7 +57,7 @@ Wie auch bei der Authentifizierung verwenden wir hier die `@angular/fire` Biblio
 ## Aufbau
 Der Firestore ist eine Dokumenten Basierende Datenbank und ist somit in Collections & Documents unterteilt.
 
-<img src="" />
+<img src="https://user-images.githubusercontent.com/40767324/103899437-b132b780-50f6-11eb-820d-767c2eed020f.png" width="800px" />
 
 ## Collection
 Der AngularFirestore Service bietet die Funktion `collection()` an, welche es ermöglicht eine "Collection" aus dem Firestore auszulesen. Auf dem Rückgabewert können dann weitere Methoden aufgerufen werden um z.B. ein neues Dokument in der Collection abzuspeichern.
