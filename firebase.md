@@ -1,3 +1,6 @@
+# Konfiguration
+
+
 # Firebase-Authentifizierung
 Firebase bietet eine Authentifizierung von Benutzern mit Backend-Dienste, benutzerfreundlicher SDKs und vorgefertigten UI-Bibliotheken an.
 Die Authentifizierung wird über Email und Passwörtern, Telefonnummern und beliebten Verbundidentitätsanbietern wie Google, Facebook und Twitter erfolgt.
@@ -47,4 +50,27 @@ Der Benutzer muss eingeloggt sein, um auf eigentliche Seiten vom Finance-Manager
 Dazu wird im Finance-Manager die Benutzerdaten anschliessend in die Cloud Firestore gespeichert.
 
 # Cloud Firestore
+Um die Daten der App zu sichern, verwenden wir die NoSql Datenbank (Cloud Firestore) von Firebase. Der Cloud Firestore verwendet eine Daten Synchronisation um die Daten auf allen verbunden Geräten in Echtzeit anzeigen zu können.
 
+Wie auch bei der Authentifizierung verwenden wir hier die `@angular/fire` Bibliothek. Es bietet alle nötigen Funktionalitäten welche wir für das Lesen und Schreiben der Daten verwenden.
+
+## Aufbau
+Der Firestore ist eine Dokumenten Basierende Datenbank und ist somit in Collections & Documents unterteilt.
+
+<img src="" />
+
+## Collection
+Der AngularFirestore Service bietet die Funktion `collection()` an, welche es ermöglicht eine "Collection" aus dem Firestore auszulesen. Auf dem Rückgabewert können dann weitere Methoden aufgerufen werden um z.B. ein neues Dokument in der Collection abzuspeichern.
+
+Beispiel:
+```javascript
+await this.afs.collection('receipt').add(addReceiptDto);
+```
+
+## Document
+Wie bei der Collection gibt es auch eine Möglichkeit um direkt auf die Referenz eines Dokumentes zugreifen zu können. Dafür wir die `doc()` Funktion verwendet.
+
+Beispiel:
+```javascript
+await this.afs.collection('receipt').doc(receiptId);
+```
