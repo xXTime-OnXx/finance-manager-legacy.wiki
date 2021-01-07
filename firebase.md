@@ -71,3 +71,5 @@ Beispiel:
 ```javascript
 this.afs.collection('receipt').doc(receiptId);
 ```
+
+# Firebase Emulators
