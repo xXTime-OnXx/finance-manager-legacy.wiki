@@ -100,7 +100,7 @@ Die Daten sollen auf dem Cloud-Firestore von Firebase persistiert werden.
 In der App soll es einen Tab für Rechnungen geben welche alle zum Benutzer gehörenden Rechnungen aufgelistet werden.
 
 ### Rechnungen manuell erstellen
-Eine manuell erfasste Rechnung soll im Rechnungs Tab über einen gut ersichtlichen Button erstellt werden können.
+Eine manuell erfasste Rechnung soll im Rechnungs/Add Tab über einen gut ersichtlichen Button erstellt werden können.
 
 ### Details von Rechnungen anzeigen
 Beim Klicken auf eine der aufgelisteten Rechnungen sollen alle nötigen Informationen angezeigt werden.
@@ -117,3 +117,28 @@ https://ionicframework.com/docs/api/fab
 
 **Issue:** [[FM-05] Manuelle Betragserfassung](https://github.com/xXTime-OnXx/finance-manager/issues/8)
 
+# Receipt Scanner
+## Summary
+Als Benutzer, möchte ich im Tab Scanner all meine bereits erfassten Rechnungen sehen sowie neue Rechnungen per Scanfunktion hinzufügen können um meine Finanzen eines Trips bestmöglich verwalten zu können.
+
+## Anforderungen
+
+### Implementierung Cloud-Firestore
+Die Daten sollen auf dem Cloud-Firestore von Firebase persistiert werden.
+
+### Rechnungen auflisten
+In der App soll es einen Tab für Rechnungen geben welche alle zum Benutzer gehörenden Rechnungen aufgelistet werden.
+
+### Rechnungen per Scanfunktion erstellen
+Eine Rechnung soll im Rechnungs/Scan Tab über einen gut ersichtlichen Button gescannt und so hinzugefügt werden können.
+
+### Scanen von Rechnungen
+In der Scanansicht soll ein Bild einer Rechnung gescannt werden können. Die erkannten Elemente solle dann einem Teilnehmer zugewiesen werden.
+
+## Umsetzung
+Todo!
+
+## Hilfestellung / Quellen
+Todo!
+
+**Issue:** [[FM-05] Manuelle Betragserfassung](https://github.com/xXTime-OnXx/finance-manager/issues/8)
