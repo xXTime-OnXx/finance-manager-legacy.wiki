@@ -141,4 +141,4 @@ Todo!
 ## Hilfestellung / Quellen
 Todo!
 
-**Issue:** [[FM-05] Manuelle Betragserfassung](https://github.com/xXTime-OnXx/finance-manager/issues/8)
+**Issue:** [[FM-04] Receipt Scanner](https://github.com/xXTime-OnXx/finance-manager/issues/7)
