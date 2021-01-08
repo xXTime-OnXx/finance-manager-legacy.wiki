@@ -1,1 +1,1 @@
-Für alle unsere Features haben wir User-Story erstellt. Probleme und Schwierigkeiten haben wir zu jeder Story hier Dokumentiert.
+Für alle unsere Features haben wir User-Story erstellt. Probleme und Schwierigkeiten haben wir zu jeder Story hier dokumentiert.
