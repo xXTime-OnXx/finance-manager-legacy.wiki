@@ -10,3 +10,7 @@ Für die Umsetzung haben wir uns GitHub und seine Features zu nutze gemacht. So 
 Die einzelnen Userstories sowie die Probleme und Schwierigkeiten die wir dabei hatten wurden in diesem Dokument festgehalten. Weiter haben wir auch alle weiteren Tools und Techniken welche wir verwendeten dokumentiert. 
 
 # Ergebnis
+Wir sind grundsätzlich mit dem Ergebnis unserer Arbeit zufrieden. Abgemachte Punkte im Team wurden erfolgreich zusammen angestrebt. 
+Während der Arbeit gab es nur wenige Probleme, die wir als Team schnell bewältigen konnten. Durch die wöchentliche Reflektion konnten wir Problemzonen direkt ansprechen und beheben. 
+Im allgemeinen sind wir gut vorangekommen, jedoch haben wir oft die Unit-Tests vernachlässigt. Die übrigen Aufgaben wurden nacheinander erfolgreich abgearbeitet und anschliessend durch Pull-Requests kontrolliert. Somit hatten wir direktes Feedback und Bestätigung durch mindestens eine weitere Person neben dem Erarbeiter. 
+Wir haben als Team gut harmoniert und uns abwechslungsweise an verschiedenen Arbeiten beteiligt, wie auch haben wir die Dokumentation immer auf dem Laufenden gehalten. Dies half uns, die Dokumentation von Anfang an als wichtiges Bestandteil des Projekts zu sehen.
