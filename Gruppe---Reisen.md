@@ -1,4 +1,3 @@
-# Gruppe / Reisen
 ## Summary
 Als Benutzer, möchte ich im Tab Reisen all meine Reisen sehen um einen besseren Überblick über meine Aktivitäten zu erhalten.
 
