@@ -82,11 +82,14 @@ Um die Emulatoren zu starten kann das `firebase-tools` cli package verwendet wer
 ```bash
 firebase emulators:start
 ```
-
-// TODO: post image from startup
-
+<img width="555" alt="Screenshot 2021-01-08 at 17 47 16" src="https://user-images.githubusercontent.com/40767324/104041765-cf251880-51d9-11eb-8ff1-aefa8185e1c9.png">
 
 ## Konfiguration
+Um auf das lokal gestartete System zugreifen zu können, müssen beim Instanziieren der Firebase Services die Grundeinstellungen überschrieben werden.
+
+Beispiel aus den TripService Tests:
+<img width="392" alt="Screenshot 2021-01-08 at 17 48 40" src="https://user-images.githubusercontent.com/40767324/104041780-d3513600-51d9-11eb-93a5-6139a7bd98fc.png">
+
 
 
 
