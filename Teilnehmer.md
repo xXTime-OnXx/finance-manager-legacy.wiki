@@ -13,6 +13,6 @@ Auf der Reise-Detail-Seite sollen die Teilnehmer unter 'Mitglieder' angezeigt we
 Wenn der Benutzer einen nicht existierenden Benutzer eingibt, soll er darauf aufmerksam gemacht werden.
 
 ## Reflexion
-Beim Bearbeiten der User Story hat es beim Erstellen der Teilnehmer einige Komplikationen gegeben mit dem Weitergeben der Id von der Reise selbst.
+Beim Bearbeiten der User Story hat es beim Erstellen der Teilnehmer einige Komplikationen gegeben mit dem Weitergeben der Id von der Reise selbst, weil die Reise-Reference beim User einzutragen vergessen gegangen ist.
 
 **Issue:** [[FM-03] Teilnehmer](https://github.com/xXTime-OnXx/finance-manager/issues/3)
