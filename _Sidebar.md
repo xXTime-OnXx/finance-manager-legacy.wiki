@@ -4,6 +4,7 @@
   * [Vorbereitung](./Vorbereitung)
   * [User Stories](./User-Stories)
     * [Authentification](./Authentification)
+    * [Gruppen / Reisen](./Gruppe---Reisen)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
