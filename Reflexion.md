@@ -3,4 +3,11 @@ Ein Projekt mit diesem Umfang und Anforderungen durften wir bisher nicht durchf�
 
 Bereits zu beginn mussten wir erkennen das wir in unserer Planungsphase mit sehr viel Euphorie und Kreativität zu viel für unsere Zeit Vorgabe geplant haben. Trotz vielen Stunden welche auch neben der Schule investiert haben war es nicht möglich alles geplante umzusetzen. So war es gezwungenermassen auch nicht möglich die Features welche wir durch unsere Lehrperson zusätzlich bekommen haben umzusetzen. Hier wäre es besser gewesen klare "must" Tasks zu definieren und welche die als "nice to have" deklariert worden wären.
 
+Weiter wurde uns klar das nicht jede Entwicklungsumgebung gleichermassen gut geeignet ist für die Entwicklung von Angular Mobile-Apps. Die Implementation von Features stellte sich mit Visual Studio Code im Gegensatz zu IntelliJ als sehr mühsam heraus. So gab es nur eine eingeschränkte Autocompletion-Funktion. Dies sind jedoch Erfahrungen die man machen muss um es bei einem nächsten Projekt besser zu machen. 
+
+Die meisten Projekte welche wir bisher hatten setzten wir alleine oder in 2er Teams um. Wir erkannten das die Kommunikation mit jedem zusätzlichen Teammitglied schwieriger wird. Was wir jedoch in Zukunft auch besser machen möchten, ist die Anzahl an Kommunikationskanälen tief zu halten. Wir hatten zu beginn unseres Projekts die Kanäle und ihre Funktion zu wenig genau definiert. So wussten wir zum teil nicht über welchen Weg wir die benötigten Informationen beziehen konnten. 
+
+Was uns im nach hinein auch auf viel, dass wir gerade am Anfang der Implementation zu viele Details ausgearbeitet haben. Am ende des Projekts würden wir gerade in dieser Phase noch mehr "straightforward" gehen und nach dem erreichen der Funktionalität zum nächsten Task über gehen. 
+
 # Schlusswort
+Es war ein sehr erfolgreiches Projekt, hinter dieser Schlussfolgerung können wir am Ende unseres Projekts ohne bedenken stehen. Auch wenn wir nicht alle angedachten Features implementieren konnten sind wir mit dem Endergebnis Stand sehr zufrieden. Wir konnte mit Spass über dieses viertel-Schuljahr viele Erkenntnisse, Erlebnisse und Erfahrungen sammeln welche wir in unsere PA aber auch in unserem Arbeitsalltag definitiv brauchen können.
