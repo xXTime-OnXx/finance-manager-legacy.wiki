@@ -19,7 +19,7 @@ Beim Klicken auf eine der aufgelisteten Reisen/Gruppen sollen alle nötigen Info
 In der Detailansicht soll über einen Button der Name der Reise/Gruppe angepasst werden können.
 
 ## Umsetzung
-Bei der Umsetzung dieser Story, gab es gewisse Anfangsschwierigkeiten, da wir uns zuerst wieder mit der Angular-Firebase Bibliothek vertraut machen mussten. Als das abrufen der Gruppen/Reisen funktionierte, konnten wir die restlichen Funktionalitäten der Story ohne weitere Verzögerungen umsetzen.
+Bei der Umsetzung dieser Story, gab es gewisse Anfangsschwierigkeiten, da wir uns zuerst wieder mit der Angular-Firebase Bibliothek vertraut machen mussten. Als das Abrufen der Gruppen/Reisen funktionierte, konnten wir die restlichen Funktionalitäten der Story ohne weitere Verzögerungen umsetzen.
 
 ## Hilfestellung / Quellen
 
