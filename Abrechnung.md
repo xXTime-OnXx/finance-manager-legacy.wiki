@@ -2,3 +2,4 @@ Da wir die wir für diese Projekt nicht sehr viel Zeit zum Entwickeln hatten, bl
 
 Referenz:
 
+**Issue:** [[FM-06] Abrechnung](https://github.com/xXTime-OnXx/finance-manager/issues/9)
