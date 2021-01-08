@@ -1,4 +1,3 @@
-# Authentification
 Als Benutzer des Finance Manager möchte ich mich Authentifizieren um als Benutzer den Finance Manager nutzen zu können.
 
 ## Anforderungen
