@@ -88,6 +88,7 @@ firebase emulators:start
 Um auf das lokal gestartete System zugreifen zu können, müssen beim Instanziieren der Firebase Services die Grundeinstellungen überschrieben werden.
 
 Beispiel aus den TripService Tests:
+
 <img width="392" alt="Screenshot 2021-01-08 at 17 48 40" src="https://user-images.githubusercontent.com/40767324/104041780-d3513600-51d9-11eb-93a5-6139a7bd98fc.png">
 
 
