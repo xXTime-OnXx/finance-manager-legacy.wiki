@@ -69,16 +69,6 @@ Um die Effizienz zu steigern, haben wir uns dafür entschieden, die aktuellen Fe
 **Kurze Reflexion**
 Wir konnten nun alle Setup Aufgaben endgültig abschliessen und uns auf die Features für den Finanzen Manager konzentrieren. Die Besprechung der Zwischenergebnisse half uns einen Überblick zum weiteren Vorgehen zu erhalten. Um die fehlenden Punkte nicht zu vernachlässigen, erstellen wir eine Todo Liste. Da wir verschiedene Features zusammenführen wollten, wurden die Unit-Tests vernachlässigt. Diese wollen wir bis zum nächsten Unterricht vervollständigen, damit die Pipeline ihren Zweck erfüllen kann.
 
-# 24.12.2020
-*
-
-**Kurze Reflexion(Ferien-Update):**
-
-# 31.12.2020
-*
-
-**Kurze Reflexion(Ferien-Update):**
-
 # 7.1.2021
 *
 
