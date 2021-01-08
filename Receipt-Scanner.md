@@ -19,6 +19,7 @@ In der Scanansicht soll ein Bild einer Rechnung gescannt werden können. Die erk
 Todo!
 
 ## Hilfestellung / Quellen
-Todo!
+
+Tesseract: [https://tesseract.projectnaptha.com/](https://tesseract.projectnaptha.com/)
 
 **Issue:** [[FM-04] Receipt Scanner](https://github.com/xXTime-OnXx/finance-manager/issues/7)
