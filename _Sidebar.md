@@ -5,6 +5,7 @@
   * [User Stories](./User-Stories)
     * [Authentification](./Authentification)
     * [Gruppen / Reisen](./Gruppe---Reisen)
+    * [Teilnehmer](./Teilnehmer)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
