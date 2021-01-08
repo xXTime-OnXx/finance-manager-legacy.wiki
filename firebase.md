@@ -73,3 +73,20 @@ this.afs.collection('receipt').doc(receiptId);
 ```
 
 # Firebase Emulators
+Das neue Feature `Firebase Emulators` ermöglicht die Applikation im Entwicklungs- oder Testverfahren zu nutzen, ohne dabei auf das Produktive System von Firebase zu zugreifen. Um dies zu erreichen, werden sogenannte Emulatoren erstellt welche das Produktive Firebase System abbilden.
+
+In unserem Fall war dies ein sehr wichtiges Feature für unsere Unit Tests. Da wir beinahe für jedes Feature eine Anbindung an den Cloud Firestore verwendeten, brauchten wir eine Möglichkeit die Bibliothek zu gebrauchen ohne auf das Produktiv System zugreifen zu müssen. Dies konnte uns Firebase Emulators liefern.
+
+## Gebrauch
+Um die Emulatoren zu starten kann das `firebase-tools` cli package verwendet werden.
+```bash
+firebase emulators:start
+```
+
+// TODO: post image from startup
+
+
+## Konfiguration
+
+
+
