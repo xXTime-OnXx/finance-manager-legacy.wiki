@@ -16,7 +16,7 @@ Eine Rechnung soll im Rechnungs/Scan Tab über einen gut ersichtlichen Button ge
 In der Scanansicht soll ein Bild einer Rechnung gescannt werden können. Die erkannten Elemente solle dann einem Teilnehmer zugewiesen werden.
 
 ## Umsetzung
-Todo!
+Die Implementierung dieses Feature begannen wir aufgrund hoher Abhängigkeit durch andere Features erst ganz am Ende unseres Projektes. Somit hielten wir die Funktionalitäten etwas einfacher und beschränkten uns auf vorgegebene Beispiele um die Gesamtfunktionalität vorzeigen zu können. Anstatt der Aufnahme eines Bildes welches später ausgelesen wird, haben wir somit ein Bild ausgewählt welches immer beim scannen angezeigt wird und schlussendlich ausgelesen werden kann. Der Aufwand einen Algorithmus zu entwickeln welcher für jede Kombination von Quittungen hätte umwandeln können, wäre zu gross gewesen.
 
 ## Hilfestellung / Quellen
 
