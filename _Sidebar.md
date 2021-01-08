@@ -9,6 +9,7 @@
     * [Manuelle Betragserfassung](./Manuelle-Betragserfassung)
     * [Receipt Scanner](./Receipt-Scanner)
     * [Abrechnung](./Abrechnung)
+    * [Test & Linting](./Test-&-Linting)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
