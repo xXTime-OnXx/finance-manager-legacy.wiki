@@ -70,6 +70,10 @@ Um die Effizienz zu steigern, haben wir uns dafür entschieden, die aktuellen Fe
 Wir konnten nun alle Setup Aufgaben endgültig abschliessen und uns auf die Features für den Finanzen Manager konzentrieren. Die Besprechung der Zwischenergebnisse half uns einen Überblick zum weiteren Vorgehen zu erhalten. Um die fehlenden Punkte nicht zu vernachlässigen, erstellen wir eine Todo Liste. Da wir verschiedene Features zusammenführen wollten, wurden die Unit-Tests vernachlässigt. Diese wollen wir bis zum nächsten Unterricht vervollständigen, damit die Pipeline ihren Zweck erfüllen kann.
 
 # 7.1.2021
-*
+*Dokumentation Schlusswort/Reflexion
+*Dokumentation Userstorys
+*Manuelle Rechnungserfassung
+*OCR Scanner
+*Teilnehmer einer Reise
 
 **Kurze Reflexion:**
