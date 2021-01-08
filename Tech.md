@@ -1,1 +1,1 @@
-This is a tech page
+Dieses Kapitel umfasst Dokumentationen zu allen technischen Bereichen unserer Projekt Arbeit.
