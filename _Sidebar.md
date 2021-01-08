@@ -7,6 +7,7 @@
     * [Gruppen / Reisen](./Gruppe---Reisen)
     * [Teilnehmer](./Teilnehmer)
     * [Manuelle Betragserfassung](./Manuelle-Betragserfassung)
+    * [Receipt Scanner](./Receipt-Scanner)
   * [Tech](./Tech)
     * [Git Workflow](./Git-Workflow)
     * [CI & CD](./CI-&-CD)
