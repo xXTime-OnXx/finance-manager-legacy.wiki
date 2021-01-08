@@ -77,3 +77,4 @@ Wir konnten nun alle Setup Aufgaben endgültig abschliessen und uns auf die Feat
 *Teilnehmer einer Reise
 
 **Kurze Reflexion:**
+Wir konnten über die Ferien viele unserer Tasks vorantreiben, unsere Dokumentation erweitern und die noch kommenden Tasks planen. Da Abgabe nicht mehr ende der Lektion ist am 08.01.2021 mussten wir unser Projekt noch nicht beenden und konnten Teile wie Ergebnis in der Dokumentation offen bleiben. Auch konnten wir Adi noch Telefonisch erreichen um einige Unklarheiten zu klären. So konnten wir eine Leitfrage welche Technisch nicht erreichbar war nach seinem Vorschlag streichen. Nun müssen wir noch offene Tasks abschliessen und mergen sowie unsere Dokumentation abschliessen. 
